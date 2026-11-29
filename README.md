@@ -11,7 +11,7 @@ Web developer focused on WordPress, web accessibility, and front-end development
 ## Featured projects
 
 - [Block theme for jimmy-longley.com](https://github.com/jimmy-longley/jimmy-longley.com-block-theme): Full Site Editing, theme.json, patterns. Lighthouse accessibility score of 100.
-- Classic theme for intoodeepoffroad.com: ACF, Custom Post Types, events calendar *(link coming soon)*
+- [Classic theme for intoodeepoffroad.com](https://github.com/jimmy-longley/intoodeepoffroad.com-classic-theme): ACF, Custom Post Types, events calendar
 
 ## Links
 
