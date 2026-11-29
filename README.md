@@ -1,16 +1,19 @@
-## Hi there 👋
+# Jimmy Longley
 
-<!--
-**jimmy-longley/jimmy-longley** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Web developer focused on WordPress, web accessibility, and front-end development.
 
-Here are some ideas to get you started:
+- 12+ years building and running websites for a public college with 1.6 million annual visitors
+- **WordPress:** custom block and classic themes, Full Site Editing, multisite, ACF, Custom Post Types, PHP upgrades, security hardening
+- **Accessibility:** WCAG 2.2 and Section 508 remediation, keyboard and screen reader testing (JAWS, NVDA)
+- **Also:** C#/.NET, Ingeniux and Sitecore CMS, Azure and IIS
+- **Currently learning:** React and custom Gutenberg blocks
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Featured projects
+
+- [Block theme for jimmy-longley.com](https://github.com/jimmy-longley/jimmy-longley.com-block-theme): Full Site Editing, theme.json, patterns. Lighthouse accessibility score of 100.
+- Classic theme for intoodeepoffroad.com: ACF, Custom Post Types, events calendar *(link coming soon)*
+
+## Links
+
+- Portfolio: [jimmy-longley.com](https://jimmy-longley.com)
+- LinkedIn: [linkedin.com/in/jimmy-longley](https://www.linkedin.com/in/jimmy-longley)
